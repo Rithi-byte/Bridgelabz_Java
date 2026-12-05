@@ -1,5 +1,12 @@
 package basicQuestions;
 import java.util.Scanner;
+
+/**
+ * 1. Calculate Simple Interest
+ * Write a program to calculate simple interest using the formula:
+ * Simple Interest = (Principal * Rate * Time) / 100.
+ * Take Principal, Rate, and Time as inputs from the user.
+ */
 //Create simpleInterest class to calculate simple interest
 public class SimpleInterest {
     public static void main(String[] args){

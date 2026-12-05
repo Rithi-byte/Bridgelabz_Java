@@ -1,6 +1,11 @@
 package basicQuestions;
 import java.util.Scanner;
 
+/**
+ * 4. Calculate Average of Three Numbers
+ * Write a program that takes three numbers as input from the user and prints
+ * their average.
+ */
 //Created averageOfThreeNumbers Class to calculate the average of three numbers
 public class AverageOfThreeNumbers {
     public static void main(String[] args) {

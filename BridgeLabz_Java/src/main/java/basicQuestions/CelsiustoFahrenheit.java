@@ -1,7 +1,12 @@
 package basicQuestions;
 import java.util.Scanner;
-//Created CelsiustoFahrenheit class to convert the temperature in Celsius as input and converts
-//it to Fahrenheit
+
+/**
+ * 3. Celsius to Fahrenheit Conversion
+ * Write a program that takes the temperature in Celsius as input and converts
+ * it to Fahrenheit using the formula:
+ * Fahrenheit = (Celsius * 9/5) + 32.
+ */
 //Result : float value(Fahrenheit)
 public class CelsiustoFahrenheit {
     public static void main(String[] args){

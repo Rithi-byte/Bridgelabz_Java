@@ -1,6 +1,12 @@
 package basicQuestions;
 import java.util.Scanner;
 
+/**
+ * 2. Perimeter of a Rectangle
+ * Write a program to calculate the perimeter of a rectangle. Take the length
+ * and width as inputs and use the formula:
+ * Perimeter = 2 * (length + width).
+ */
 //Created perimeterOfRectangle Class to calculate the perimeter of a rectangle
 public class PerimeterOfRectangle {
     public static void main(String[] args) {

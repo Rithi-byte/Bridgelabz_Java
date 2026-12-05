@@ -1,5 +1,11 @@
 package basicQuestions;
 import java.util.Scanner;
+
+/**
+ * 2. Add Two Numbers
+ * Write a program that takes two numbers as input from the user and prints
+ * their sum.
+ */
 //Created addTwoNumbers Class to add two numbers
 public class AddTwoNumbers {
     public static void main(String[] args){

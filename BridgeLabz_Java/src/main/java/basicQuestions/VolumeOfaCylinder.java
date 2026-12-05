@@ -1,5 +1,12 @@
 package basicQuestions;
 import java.util.Scanner;
+
+/**
+ * 5. Volume of a Cylinder
+ * Write a program to calculate the volume of a cylinder. Take the radius and
+ * height as inputs and use the formula:
+ * Volume = π * radius^2 * height.
+ */
 //Created VolumeOfaCylinder class to calculate the volume of a cylinder
 public class VolumeOfaCylinder {
     public static void main(String[] args){
