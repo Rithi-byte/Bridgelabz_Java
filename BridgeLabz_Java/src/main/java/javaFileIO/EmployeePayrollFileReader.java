@@ -4,6 +4,12 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 
+/**
+ * Create an Employee
+ * Payroll Service to Read
+ * and Write Employee
+ * Payroll to a Console - Create Employee Payroll Class of id, name and Salary
+ */
 public class EmployeePayrollFileReader {
 
     public static void main(String[] args) {

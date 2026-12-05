@@ -4,6 +4,12 @@ import java.io.BufferedReader;
 import java.io.FileReader;
 import java.io.IOException;
 
+/**
+ * Ability for Employee
+ * Payroll Service to print
+ * the Employee Payrolls - Using File IO print the lines in the Payroll File - Count Number of Entries to ensure the Operation
+ * worked
+ */
 public class EmployeePayrollFilePrinter {
 
     public static void main(String[] args) {

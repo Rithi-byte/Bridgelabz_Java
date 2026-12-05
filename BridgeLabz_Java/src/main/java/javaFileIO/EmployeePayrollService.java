@@ -7,6 +7,14 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Scanner;
 
+/**
+ * Create an Employee Payroll
+ * Service to store Employee
+ * Payroll into a File - Create Employee Payroll Class of id, name and Salary
+ * - Populate Test Employee Payroll Object
+ * - Write Employee Payroll to File Use File IO
+ * - Count Number of Entries to ensure the Operation worked
+ */
 public class EmployeePayrollService {
 
     // Employee Payroll Class
