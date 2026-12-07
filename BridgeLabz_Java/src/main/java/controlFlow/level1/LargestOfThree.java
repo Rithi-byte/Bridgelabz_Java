@@ -1,5 +1,14 @@
 package controlFlow.level1;
 import java.util.Scanner;
+
+/**
+ * Write a program to check if the first, second, or third number is the largest of the three.
+ * I/P => number1, number2, number3
+ * O/P =>
+ * Is the first number the largest? ____
+ * Is the second number the largest? ___
+ * Is the third number the largest? ___
+ */
 // Created class LargestOfThree to find the largest number
 public class LargestOfThree {
 

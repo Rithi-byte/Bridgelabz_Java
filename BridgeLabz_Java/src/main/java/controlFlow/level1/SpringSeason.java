@@ -1,6 +1,11 @@
 package controlFlow.level1;
 import java.util.Scanner;
 
+/**
+ * Write a program SpringSeason that takes two int values month and day from the command line and prints “Its a Spring Season” otherwise prints “Not a Spring Season”.
+ * Hint =>
+ * Spring Season is from March 20 to June 20
+ */
 // Create SpringSeason class to check whether the given date falls in spring season
 public class SpringSeason {
 

@@ -1,5 +1,12 @@
 package controlFlow.level2;
 import java.util.Scanner;
+
+/**
+ * Write a program to input marks and 3 subjects physics, chemistry and maths. Compute the percentage and then calculate the grade as per the following guidelines
+ *
+ * Hint =>
+ * Ensure the Output clearly shows the Average Mark as well as the Grade and Remarks
+ */
 // Created StudentGrade class to calculate average marks and grade
 public class GradeRemark {
     /**

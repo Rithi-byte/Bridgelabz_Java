@@ -1,5 +1,11 @@
 package controlFlow.level1;
 import java.util.Scanner;
+
+/**
+ * Write a program to check if the first is the smallest of the 3 numbers.
+ * I/P => number1, number2, number3
+ * O/P => Is the first number the smallest? ____
+ */
 //Created class SmallestOfThree to find the smallest number
 public class SmallestOfThree {
     /**

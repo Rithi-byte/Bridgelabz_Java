@@ -1,6 +1,12 @@
 package javaProgrammingElement.level2;
 import java.util.Scanner;
 
+/**
+ * Write a program to input the Principal, Rate, and Time values and calculate Simple Interest.
+ * Hint => Simple Interest = Principal * Rate * Time / 100
+ * I/P => principal, rate, time
+ * O/P => The Simple Interest is ___ for Principal ___, Rate of Interest ___ and Time ___
+ */
 //Created simpleInterestCalculation Class to calculate simple interest
 public class SimpleInterestCalculation {
     public static void main(String[] args) {

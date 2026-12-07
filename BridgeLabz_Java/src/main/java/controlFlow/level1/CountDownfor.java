@@ -1,5 +1,14 @@
 package controlFlow.level1;
 import java.util.Scanner;
+
+/**
+ * Write a program to count down the number from the user input value to 1 using a while loop for a rocket launch
+ * Hint =>
+ * Create a variable counter to take user inputted value for the countdown.
+ * Use the while loop to check if the counter is 1
+ * Inside a while loop, print the value of the counter and decrement the counter.
+ * Rewrite program 8 to do the countdown using the for-loop
+ */
 //Created class CountDown to take an integer and print till it reaches 1
 public class CountDownfor {
     /**

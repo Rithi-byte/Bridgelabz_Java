@@ -1,6 +1,12 @@
 package javaProgrammingElement.level1;
 import java.util.Scanner;
 
+/**
+ * Write a program to input the unit price of an item and the quantity to be bought. Then, calculate the total price.
+ * Hint => NA
+ * I/P => unitPrice, quantity
+ * O/P => The total purchase price is INR ___ if the quantity ___ and unit price is INR ___
+ */
 // Created PurchaseCalculator Class to calculate the total price of a purchase
 class PurchaseCalculator {
     public static void main(String[] args) {

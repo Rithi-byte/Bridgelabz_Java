@@ -1,6 +1,12 @@
 package javaProgrammingElement.level2;
 import java.util.Scanner;
 
+/**
+ * Write a program to take 2 numbers and print their quotient and reminder
+ * Hint => Use division operator (/) for quotient and moduli operator (%) for reminder
+ * I/P => number1, number2
+ * O/P => The Quotient is ___ and Reminder is ___ of two number ___ and ___
+ */
 //Created quotientAndRemainder Class to calculate quotient and remainder
 public class QuotientAndRemainder {
     public static void main(String[] args) {

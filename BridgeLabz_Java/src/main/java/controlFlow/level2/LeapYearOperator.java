@@ -1,5 +1,9 @@
 package controlFlow.level2;
 import java.util.Scanner;
+
+/**
+ * Rewrite program 1 to determine Leap Year with single if condition using logical and && and or || operators
+ */
 //Created LeapYearOperator class to check if it is a leap year or not
 public class LeapYearOperator {
     /**

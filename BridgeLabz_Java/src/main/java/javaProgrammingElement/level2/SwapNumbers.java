@@ -1,6 +1,15 @@
 package javaProgrammingElement.level2;
 import java.util.Scanner;
 
+/**
+ * Create a program to swap two numbers
+ * Hint =>
+ * Create a variable number1 and take user input.
+ * Create a variable number2 and take user input.
+ * Swap number1 and number2  and print the swapped output
+ * I/P => number1, number2
+ * O/P => The swapped numbers are  ___ and ___
+ */
 //Created swapNumbers Class to swap two numbers
 public class SwapNumbers {
     public static void main(String[] args) {

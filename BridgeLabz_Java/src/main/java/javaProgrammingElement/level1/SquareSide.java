@@ -1,6 +1,12 @@
 package javaProgrammingElement.level1;
 import java.util.Scanner;
 
+/**
+ * Write a program to find the side of the square whose parameter you read from user
+ * Hint => Perimeter of Square is 4 times side
+ * I/P => perimeter
+ * O/P => The length of the side is ___ whose perimeter is ____
+ */
 // Created SquareSide Class to find the side of a square from its perimeter
 class SquareSide {
     public static void main(String[] args) {

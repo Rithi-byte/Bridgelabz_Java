@@ -1,5 +1,12 @@
 package controlFlow.level1;
 import java.util.Scanner;
+
+/**
+ * Rewrite the program 10 to find the sum until the user enters 0 or a negative number using while loop and break statement
+ * Hint =>
+ * Use infinite while loop as in while (true)
+ * Take the user entry and check if the user entered 0 or a negative number to break the loop using break;
+ */
 //Created class SumOfNaturalWhile  to find the sum of n natural numbers using while loop
 public class SumOfNaturalWhile {
     /**

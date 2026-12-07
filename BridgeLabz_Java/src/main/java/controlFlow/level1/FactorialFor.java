@@ -1,5 +1,12 @@
 package controlFlow.level1;
 import java.util.Scanner;
+
+/**
+ * Rewrite program 14 using for loop
+ * Hint =>
+ * Take the integer input, check for natural number and determine the
+ * factorial using for loop and finally print the result.
+ */
 //Created FactorialFor class to factorial of an integer entered by the user.
 public class FactorialFor {
     /**

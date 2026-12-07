@@ -3,6 +3,14 @@ package controlFlow.level1;
 
 import java.util.Scanner;
 
+/**
+ * Write a program to check whether a number is positive, negative, or zero.
+ * Hint =>
+ * Get integer input from the user and store it in the number variable.
+ * If the number is positive, print positive.
+ * If the number is negative, print negative.
+ * If the number is zero, print zero.
+ */
 // Create NumberCheck class to check whether a number is positive, negative, or zero
 public class NumberCheck {
 

@@ -1,5 +1,9 @@
 package controlFlow.level2;
 import java.util.Scanner;
+
+/**
+ * Rewrite the program 5 FizzBuzz using while loop
+ */
 //Created class FizzBuzzWhile to print the number
 // but for multiples of 3 print "Fizz" instead of the number, for multiples of 5 print "Buzz", and for multiples of both print "FizzBuzz"
 

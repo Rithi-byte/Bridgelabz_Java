@@ -1,6 +1,15 @@
 package controlFlow.level2;
 import java.util.Scanner;
 
+/**
+ * Create a program to find the power of a number.
+ * Hint =>
+ * Get integer input for two variables named number and power.
+ * Create a result variable with an initial value of 1.
+ * Run a for loop from i = 1 to i <= power.
+ * In each iteration of the loop, multiply the result with the number and assign the value to the result.
+ * Finally, print the result
+ */
 //Created PowerCalculator class to calculate the power of a number
 public class PowerCalculator {
     /**

@@ -1,5 +1,13 @@
 package controlFlow.level1;
 import java.util.Scanner;
+
+/**
+ *Create a program to find the bonus of employees based on their years of service.
+ * Hint =>
+ * Zara decided to give a bonus of 5% to employees whose year of service is more than 5 years.
+ * Take salary and year of service in the year as input.
+ * Print the bonus amount.
+ */
 //Created BonusOfEmployees class to find the bonus of employees based on their years of service.
 public class BonusOfEmployees {
     /**

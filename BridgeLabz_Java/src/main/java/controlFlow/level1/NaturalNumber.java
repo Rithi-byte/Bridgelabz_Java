@@ -1,5 +1,10 @@
 package controlFlow.level1;
 import java.util.Scanner;
+
+/**
+ * Create NaturalNumber class to check
+ * if it is a natural number and give the sum of n
+ */
 //Create NaturalNumber class to check if it is a natural number and give the sum of n
 public class NaturalNumber {
     /**

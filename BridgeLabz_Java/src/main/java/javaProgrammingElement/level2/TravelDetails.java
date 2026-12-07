@@ -1,6 +1,16 @@
 package javaProgrammingElement.level2;
 import java.util.Scanner;
 
+/**
+ * Rewrite the Sample Program 2 with user inputs
+ * Hint =>
+ * Create variables and take user inputs for name, fromCity, viaCity, toCity
+ * Create variables and take user inputs for distances fromToVia and viaToFinalCity in Miles
+ * Create Variables and take time taken
+ * Finally, print the result and try to understand operator precedence.
+ * I/P => fee, discountPrecent
+ * O/P => The results of Int Operations are ___, ___, and ___
+ */
 //Created travelDetails Class to calculate travel distance and time
 public class TravelDetails {
     public static void main(String[] args) {

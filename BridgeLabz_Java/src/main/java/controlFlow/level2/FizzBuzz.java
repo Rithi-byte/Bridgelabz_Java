@@ -1,5 +1,11 @@
 package controlFlow.level2;
 import java.util.Scanner;
+
+/**
+ * Write a program FizzBuzz, take a number as user input, and if it is a positive integer loop from 0 to the number and print the number, but for multiples of 3 print "Fizz" instead of the number, for multiples of 5 print "Buzz", and for multiples of both print "FizzBuzz".
+ * Hint =>
+ * Write the program and use for loop
+ */
 //Created class FizzBuzz to print the number
 // but for multiples of 3 print "Fizz" instead of the number, for multiples of 5 print "Buzz", and for multiples of both print "FizzBuzz"
 
