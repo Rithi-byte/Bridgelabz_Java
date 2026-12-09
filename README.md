@@ -9,6 +9,8 @@ BridgeLabz training program. Assignments are taken from Google Classroom (GCR).
 - `feature/*` : week-wise topic branches containing the solutions
 
 ## Daily Task Update
+| **Day** | **Date** | **What I Have Done** | **What I Will Do** | **Issues Faced** |
+| --- | --- | --- | --- | --- |
 | 48 | 09-12-2026 | Revised the layered architecture of Spring Boot applications (`Controller`, `Service`, and `Repository`); Revised `@Service` and `@Repository` annotations and the request flow between layers. | Revise Spring Data JPA and database connectivity; Prepare for the upcoming technical review. | None. |
 | 47 | 08-12-2026 | Revised REST API concepts and HTTP methods (GET, POST, PUT, and DELETE); Revised `@PathVariable`, `@RequestParam`, `@RequestBody`, `ResponseEntity`, and HTTP status codes. | Revise the layered architecture of Spring Boot applications. | None. |
 | 46 | 07-12-2026 | Revised Spring MVC architecture and the request flow through `DispatcherServlet`; Revised `@Controller`, `@RestController`, `@RequestMapping`, and `@GetMapping`. | Revise REST APIs and request handling annotations. | None. |
